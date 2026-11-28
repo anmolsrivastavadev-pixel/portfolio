@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anmol Srivastava | AI Builder &amp; Student</title>
+<meta name="description" content="Anmol Srivastava, a Year 12 student in Bristol who turns ideas into AI products people can use.">
+<meta name="theme-color" content="#f7f6f2">
+<meta property="og:title" content="Anmol Srivastava">
+<meta property="og:description" content="I turn ideas into AI products people can use.">
+<meta property="og:image" content="anmol-cutout.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%235b4cf0'/%3E%3Cstop offset='1' stop-color='%23f0702e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%2312121a'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='url(%23g)'%3EAS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Light, warm page with a faint grid. Hero: headline with a rotating gradient word, pixel-dissolving portrait with floating cards.
+   Then a scroll-driven "fly-through": each chapter (projects, experience, competitions, contact) gets an info card on the left
+   and a coloured tile that flies in from the distance on the right, through a field of drifting pixels. */
+:root{
+  --bg:#f7f6f2; --ink:#111114; --muted:#5d5f68; --faint:#9a9ca5; --line:#e6e3da; --card:#ffffff;
+  --violet:#5b4cf0; --orange:#f0702e; --green:#16a34a;
+  --grad:linear-gradient(92deg,#5b4cf0 0%,#9b45e6 45%,#f0702e 100%);
+  --display:"Inter Tight",Inter,system-ui,sans-serif; --body:Inter,system-ui,-apple-system,sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:linear-gradient(to right,rgba(17,17,20,.045) 1px,transparent 1px),linear-gradient(to bottom,rgba(17,17,20,.045) 1px,transparent 1px);
+  background-size:72px 72px;mask-image:radial-gradient(ellipse 90% 80% at 50% 30%,#000 40%,transparent 100%)}
+body::after{content:"";position:fixed;inset:-20%;pointer-events:none;z-index:0;
+  background:radial-gradient(40% 35% at 15% 10%,rgba(91,76,240,.10),transparent 70%),radial-gradient(35% 30% at 85% 75%,rgba(240,112,46,.10),transparent 70%)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--violet);outline-offset:3px;border-radius:8px}
+.wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding-inline:40px}
+@media (max-width:640px){.wrap{padding-inline:16px}}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mono{font-family:var(--mono)}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:20;transition:background .3s,box-shadow .3s}
+header.scrolled{background:rgba(247,246,242,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo{width:42px;height:42px;border-radius:12px;background:#12121a;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:16px;letter-spacing:-.02em}
+.brand b{display:block;font-family:var(--display);font-weight:600;font-size:16px;line-height:1.1}
+.brand small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;color:var(--faint);text-transform:uppercase;margin-top:3px}
+nav{display:flex;align-items:center;gap:6px}
+nav a{text-decoration:none;font-size:14px;font-weight:500;color:var(--muted);padding:8px 12px;border-radius:999px;transition:color .15s,background .15s}
+nav a:hover{color:var(--ink);background:rgba(17,17,20,.05)}
+nav a.cta{background:var(--ink);color:#fff;padding:9px 16px;margin-left:4px}
+nav a.cta:hover{background:#000;color:#fff}
+@media (max-width:720px){nav a:not(.cta):not(.cv){display:none}}
+@media (max-width:560px){.brand small{display:none}nav a{white-space:nowrap}nav a.cta{padding:9px 14px}.float{display:none}.pill{font-size:12px}}
+
+/* hero */
+.hero{overflow:clip;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:112px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;width:100%}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:13px;color:var(--muted);box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(22,163,74,.15)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(42px,5.4vw,78px);line-height:1;letter-spacing:-.035em;margin:26px 0 22px}
+h1 .rot{display:inline-block;min-width:1ch;padding-bottom:.08em}
+h1 .rot.out{animation:wordOut .35s ease forwards}
+h1 .rot.in{animation:wordIn .45s cubic-bezier(.2,.8,.2,1) both}
+@keyframes wordOut{to{opacity:0;transform:translateY(-.25em);filter:blur(6px)}}
+@keyframes wordIn{from{opacity:0;transform:translateY(.3em);filter:blur(6px)}}
+.lede{font-size:18px;color:var(--muted);max-width:52ch;margin:0}
+.lede b{color:var(--ink);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 24px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line);background:var(--card);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(17,17,20,.08)}
+.btn.dark{background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:0 10px 30px rgba(17,17,20,.18)}
+.btn svg{width:15px;height:15px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.tags span{font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;padding:5px 10px;border-radius:8px;background:rgba(17,17,20,.05);color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:34px;max-width:600px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.stat b{display:block;font-family:var(--display);font-size:30px;font-weight:800;letter-spacing:-.04em;line-height:1.05}
+.stat span{font-size:12.5px;color:var(--muted);line-height:1.3;display:block;margin-top:4px}
+@media (max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* portrait */
+.stage-portrait{position:relative;aspect-ratio:1;width:100%;max-width:560px;justify-self:center}
+.orbit{position:absolute;inset:-2%;border-radius:50%;border:1px solid rgba(91,76,240,.25)}
+.orbit.o2{inset:-10%;border-color:rgba(240,112,46,.22);border-style:dashed;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.disc{position:absolute;inset:7%;border-radius:50%;background:radial-gradient(circle at 50% 35%,#ece9ff 0%,#d9d4ff 45%,#f6e3d6 100%);box-shadow:0 0 0 10px rgba(255,255,255,.7),0 30px 80px rgba(91,76,240,.18)}
+#pix{position:absolute;left:0;top:0;width:100%;height:100%;clip-path:circle(43% at 50% 50%)}
+.float{position:absolute;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;padding:10px 14px;box-shadow:0 12px 30px rgba(17,17,20,.08);animation:bob 6s ease-in-out infinite}
+.float b{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600}
+.float b::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--grad)}
+.float span{display:block;font-family:var(--mono);font-size:11px;color:var(--faint);margin-top:2px}
+.f1{left:-4%;top:14%}.f2{right:-6%;top:34%;animation-delay:-2s}.f3{left:-8%;top:62%;animation-delay:-4s}.f4{right:2%;bottom:4%;animation-delay:-1s}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr}
+  .stage-portrait{max-width:400px;order:-1;margin-top:8px}
+  .f1{left:0}.f2{right:0}.f3{left:0}
+}
+
+/* index */
+.index{padding:40px 0 20px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--faint);display:flex;align-items:center;gap:12px}
+.eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
+.index ol{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.index a{display:flex;gap:12px;align-items:baseline;padding:14px 16px;border-radius:14px;text-decoration:none;background:rgba(255,255,255,.6);border:1px solid var(--line);transition:background .15s,transform .15s}
+.index a:hover{background:#fff;transform:translateY(-2px)}
+.index a em{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--violet)}
+.index a span{font-weight:600;font-size:14.5px}
+@media (max-width:900px){.index ol{grid-template-columns:repeat(2,1fr)}}
+
+/* fly-through */
+.fly{position:relative}
+.fly .sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#field{position:absolute;inset:0;width:100%;height:100%}
+.progress{position:absolute;left:0;top:0;height:3px;background:var(--grad);width:0;z-index:5}
+.scene{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,460px) 1fr;gap:40px;align-items:center;max-width:1240px;margin:0 auto;padding:96px 40px 40px}
+.info{position:relative;height:min(560px,calc(100svh - 150px))}
+.card{position:absolute;inset:0;background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:28px;padding:30px 30px 26px;box-shadow:0 30px 80px rgba(17,17,20,.10);display:flex;flex-direction:column;gap:14px;opacity:0;transform:translateY(24px) scale(.98);transition:opacity .45s,transform .55s cubic-bezier(.2,.8,.2,1);pointer-events:none;overflow:auto}
+.card.on{opacity:1;transform:none;pointer-events:auto}
+.card .top{display:flex;align-items:center;gap:12px}
+.num{font-family:var(--display);font-weight:800;font-size:30px;letter-spacing:-.04em}
+.chip{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:rgba(91,76,240,.08);color:var(--violet)}
+.status{margin-left:auto;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);display:flex;align-items:center;gap:6px}
+.status.live{color:var(--green)}
+.status.live::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.card h2{font-family:var(--display);font-weight:800;font-size:clamp(32px,3.4vw,44px);letter-spacing:-.045em;line-height:1;margin:0}
+.card .pitch{color:var(--muted);margin:0;font-size:15.5px}
+.card img{width:100%;aspect-ratio:16/7;object-fit:cover;object-position:top;border-radius:14px;border:1px solid var(--line);background:#eee}
+.card ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:14.5px}
+.card li{display:flex;gap:10px}
+.card li::before{content:"✓";color:var(--green);font-weight:700}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.stack span{font-family:var(--mono);font-size:11px;padding:4px 9px;border-radius:7px;background:rgba(17,17,20,.05);color:var(--muted)}
+.visit{align-self:flex-end;display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-size:14px;font-weight:600}
+.visit svg{width:13px;height:13px}
+.rows{display:flex;flex-direction:column;gap:12px}
+.row{padding:12px 14px;border-radius:14px;background:rgba(17,17,20,.035)}
+.row b{display:flex;justify-content:space-between;gap:10px;font-size:15px}
+.row b em{font-style:normal;font-family:var(--mono);font-size:11.5px;color:var(--faint);white-space:nowrap}
+.row p{margin:3px 0 0;font-size:14px;color:var(--muted)}
+.tiles{position:relative;height:100%;perspective:1200px}
+.tile{position:absolute;left:50%;top:50%;width:min(440px,80%);aspect-ratio:5/4;margin:0;border-radius:26px;color:#fff;padding:22px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;
+  box-shadow:0 0 0 8px rgba(255,255,255,.55),0 40px 90px rgba(17,17,20,.25);transform:translate(-50%,-50%) translateZ(-1600px);opacity:0;will-change:transform,opacity}
+.tile::before{content:"";position:absolute;inset:0;background-image:linear-gradient(to right,rgba(255,255,255,.12) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,.12) 1px,transparent 1px);background-size:34px 34px}
+.tile .tn{position:relative;align-self:flex-start;font-family:var(--mono);font-size:12px;background:rgba(0,0,0,.25);padding:4px 9px;border-radius:8px}
+.tile .mark{position:absolute;right:20px;top:10px;font-family:var(--display);font-weight:800;font-size:110px;letter-spacing:-.06em;opacity:.18;line-height:1}
+.tile h3{position:relative;margin:0;font-family:var(--display);font-weight:800;font-size:clamp(28px,3vw,40px);letter-spacing:-.04em;line-height:1}
+.t-up{background:linear-gradient(135deg,#2563eb,#06b6d4)}
+.t-rift{background:linear-gradient(135deg,#e11d48,#f97316)}
+.t-dor{background:linear-gradient(135deg,#1f2937,#6d28d9)}
+.t-sky{background:linear-gradient(135deg,#0f766e,#84cc16)}
+.t-exp{background:linear-gradient(135deg,#7c3aed,#db2777)}
+.t-comp{background:linear-gradient(135deg,#ca8a04,#ea580c)}
+.t-learn{background:linear-gradient(135deg,#0ea5e9,#6366f1)}
+.t-talk{background:var(--grad)}
+.hint{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.contact-email{display:flex;align-items:center;gap:10px;padding:8px 8px 8px 16px;border:1px solid var(--line);border-radius:999px;font-family:var(--mono);font-size:13px;background:#fff}
+.contact-email button{margin-left:auto;border:0;background:rgba(91,76,240,.1);color:var(--violet);font:600 12px var(--body);padding:7px 12px;border-radius:999px;cursor:pointer}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-size:14px;font-weight:500;background:#fff}
+.card h2.big{font-size:clamp(38px,4vw,52px)}
+
+/* small screens and reduced motion: plain stacked cards */
+@media (max-width:900px),(prefers-reduced-motion:reduce){
+  .fly .sticky{position:static;height:auto;overflow:visible}
+  #field,.tiles,.progress,.hint{display:none}
+  .scene{position:static;display:block;padding:20px 16px 40px}
+  .info{height:auto;display:flex;flex-direction:column;gap:18px;max-width:620px;margin:0 auto}
+  .card{position:relative;opacity:1;transform:none;pointer-events:auto;overflow:visible}
+  .fly .spacer{display:none}
+}
+@media (prefers-reduced-motion:reduce){.orbit.o2,.float{animation:none}h1 .rot{animation:none!important}}
+footer{position:relative;z-index:1;padding:28px 0 40px;color:var(--faint);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap">
+    <a class="brand" href="#home"><span class="logo"><span class="grad">AS</span></span><span><b>Anmol Srivastava</b><small>AI · Builder · Student</small></span></a>
+    <nav aria-label="Primary">
+      <a href="#journey">Work</a>
+      <a href="#ch-5">Experience</a>
+      <a class="cv" href="../resume.pdf target="_blank" rel="noopener">CV</a>
+      <a class="cta" href="#ch-8">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <span class="pill"><i></i>Open to internships &amp; work experience · Bristol, UK</span>
+      <h1>I turn ideas into<br><span class="rot grad" id="rot">AI products</span><br>people can use.</h1>
+      <p class="lede">I'm <b>Anmol Srivastava</b>, a Year 12 student at Redland Green School studying Maths, Further Maths, Computer Science and Physics. I build with AI coding tools, and I'm learning the engineering underneath so I can explain every part.</p>
+      <div class="btns">
+        <a class="btn dark" href="#journey">See my work <svg viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn" href="#ch-1">Fly through my projects</a>
+      </div>
+      <div class="tags"><span>AI products</span><span>Swarm robotics</span><span>Maths &amp; CS</span><span>Bristol, UK</span></div>
+      <div class="stats">
+        <div class="stat"><b>4</b><span>products built</span></div>
+        <div class="stat"><b>3</b><span>platforms: web, Mac, Android</span></div>
+        <div class="stat"><b>12+</b><span>data sources in Upcurrent</span></div>
+        <div class="stat"><b>5</b><span>GCSE grade 9s</span></div>
+      </div>
+    </div>
+    <div class="stage-portrait" aria-hidden="true">
+      <div class="orbit o2"></div><div class="orbit"></div><div class="disc"></div>
+      <canvas id="pix"></canvas>
+      <div class="float f1"><b>AI products</b><span>Upcurrent · Rift</span></div>
+      <div class="float f2"><b>Swarm robotics</b><span>Kilobots · Jul 2027</span></div>
+      <div class="float f3"><b>Mac &amp; Android</b><span>Dormer · Skyline</span></div>
+      <div class="float f4"><b>Maths &amp; CS</b><span>A-levels · Ritangle</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="index" id="journey">
+  <div class="wrap">
+    <p class="eyebrow">Index</p>
+    <ol>
+      <li><a href="#ch-1"><em>001</em><span>Upcurrent</span></a></li>
+      <li><a href="#ch-2"><em>002</em><span>Rift</span></a></li>
+      <li><a href="#ch-3"><em>003</em><span>Dormer</span></a></li>
+      <li><a href="#ch-4"><em>004</em><span>Skyline Ready</span></a></li>
+      <li><a href="#ch-5"><em>005</em><span>Experience</span></a></li>
+      <li><a href="#ch-6"><em>006</em><span>Competitions</span></a></li>
+      <li><a href="#ch-7"><em>007</em><span>Learning now</span></a></li>
+      <li><a href="#ch-8"><em>008</em><span>Contact</span></a></li>
+    </ol>
+  </div>
+</section>
+
+<section class="fly" id="fly">
+  <div class="sticky">
+    <canvas id="field"></canvas>
+    <div class="progress" id="prog"></div>
+    <div class="scene">
+      <div class="info">
+        <article class="card">
+          <div class="top"><span class="num grad">001</span><span class="chip">AI · Data pipelines</span><span class="status live">Live</span></div>
+          <h2>Upcurrent</h2>
+          <p class="pitch">A free dashboard that spots which AI tools are actually taking off.</p>
+          <img src="../shot-upcurrent.jpg alt="Upcurrent dashboard" loading="lazy">
+          <ul><li>Checks GitHub, Hugging Face, arXiv, Hacker News, lab blogs and news every 30 minutes</li><li>Scores each item 0 to 100 for momentum</li><li>Flags breakouts and checks hype against real usage</li></ul>
+          <div class="stack"><span>12+ APIs &amp; feeds</span><span>Scheduled pipeline</span><span>GitHub Pages</span></div>
+          <a class="visit" href="https://anmolsrivastavadev-pixel.github.io/upcurrent/" target="_blank" rel="noopener">Visit Upcurrent <svg viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+        </article>
+        <article class="card">
+          <div class="top"><span class="num grad">002</span><span class="chip">AI · Market research</span><span class="status live">Live</span></div>
+          <h2>Rift</h2>
+          <p class="pitch">Market research that starts from real customer pain.</p>
+          <img src="../shot-rift.jpg alt="Rift" loading="lazy">
+          <ul><li>Searches seven sources for repeated complaints</li><li>Clusters them with AI and scores ideas 0 to 100</li><li>Every idea links back to the posts behind it</li></ul>
+          <div class="stack"><span>Next.js</span><span>AI clustering</span><span>Weekly alerts</span><span>Vercel</span></div>
+          <a class="visit" href="https://rift-fawn.vercel.app/" target="_blank" rel="noopener">Visit Rift <svg viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+        </article>
+        <article class="card">
+          <div class="top"><span class="num grad">003</span><span class="chip">macOS · AI assistant</span><span class="status live">Live</span></div>
+          <h2>Dormer</h2>
+          <p class="pitch">An AI companion that lives on your Mac.</p>
+          <img src="../shot-dormer.jpg alt="Dormer" loading="lazy">
+          <ul><li>Native download for Apple Silicon on macOS 15+</li><li>Landing page with downloads</li><li>Windows version on the way</li></ul>
+          <div class="stack"><span>macOS app</span><span>Apple Silicon</span><span>Vercel</span></div>
+          <a class="visit" href="https://website-delta-six-64.vercel.app/" target="_blank" rel="noopener">Visit Dormer <svg viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+        </article>
+        <article class="card">
+          <div class="top"><span class="num grad">004</span><span class="chip">Android · Prototype</span><span class="status">Paused</span></div>
+          <h2>Skyline Ready</h2>
+          <p class="pitch">Storage planning for phone-first creators and crews.</p>
+          <img src="../shot-skyline.jpg alt="Skyline Ready" loading="lazy">
+          <ul><li>Forecasts storage before a shoot</li><li>Moves media off the phone</li><li>Verifies every copy with SHA-256 before anything is deleted</li></ul>
+          <div class="stack"><span>Android</span><span>On-device</span><span>Privacy first</span></div>
+          <a class="visit" href="https://skyline-ready.vercel.app/" target="_blank" rel="noopener">See the prototype <svg viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+        </article>
+        <article class="card">
+          <div class="top"><span class="num grad">005</span><span class="chip">Experience</span></div>
+          <h2>Experience</h2>
+          <div class="rows">
+            <div class="row"><b>Bristol Robotics Lab <em>Jul 2027</em></b><p>Confirmed placement in Prof Sabine Hauert's swarm robotics group: running Kilobot experiments on how robots reach group decisions, and coding their behaviour in C.</p></div>
+            <div class="row"><b>Access to Bristol · Computer Science <em>Oct – Dec 2026</em></b><p>University of Bristol programme: Cryptography in Python, mathematical modelling and Artificial Evolution.</p></div>
+            <div class="row"><b>EY · Work experience <em>Nov 2026</em></b><p>A week seeing how a large firm works across finance and AI.</p></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="top"><span class="num grad">006</span><span class="chip">Competitions</span></div>
+          <h2>Competitions</h2>
+          <div class="rows">
+            <div class="row"><b>MEI Ritangle <em>Oct – Dec 2026</em></b><p>Team maths competition. We cracked a lattice problem by switching from guessing to a systematic search in Python.</p></div>
+            <div class="row"><b>UKMT Senior Maths Challenge <em>Oct 2026</em></b><p>National problem-solving challenge.</p></div>
+            <div class="row"><b>Bebras · British Informatics Olympiad <em>2026 – 27</em></b><p>Computational thinking and programming olympiads.</p></div>
+            <div class="row"><b>BPhO Computational Challenge <em>2027</em></b><p>Modelling physics with code, with a classmate.</p></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="top"><span class="num grad">007</span><span class="chip">Learning now</span></div>
+          <h2>Learning now</h2>
+          <p class="pitch">I build with AI tools, and I'm learning what's underneath, so I can explain every line.</p>
+          <div class="rows">
+            <div class="row"><b>How language models work</b><p>Tokens, byte pair encoding and next-token prediction, from Andrej Karpathy's lectures.</p></div>
+            <div class="row"><b>Maths for machine learning</b><p>Calculus, linear algebra and probability, through A-level Further Maths and 3Blue1Brown.</p></div>
+            <div class="row"><b>Python and C</b><p>Python for A-level CS, and C ready for the Kilobot robots.</p></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="top"><span class="num grad">008</span><span class="chip">Contact</span></div>
+          <h2 class="big">Let's build<br><span class="grad">something people use.</span></h2>
+          <p class="pitch">Got an internship, a project or an idea? Email is the fastest way to reach me.</p>
+          <a class="btn dark" href="mailto:anmol.srivastava.dev@gmail.com" style="align-self:flex-start">Send an email <svg viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></a>
+          <div class="contact-email"><span id="em">anmol.srivastava.dev@gmail.com</span><button type="button" id="copy">Copy</button></div>
+          <div class="links"><a href="https://github.com/anmolsrivastavadev-pixel" target="_blank" rel="noopener">GitHub ↗</a><a href="../resume.pdf target="_blank" rel="noopener">CV ↗</a></div>
+          <p class="pitch" style="font-size:14px">Bristol, UK · Open to internships &amp; work experience</p>
+        </article>
+      </div>
+      <div class="tiles" aria-hidden="true">
+        <figure class="tile t-up"><span class="tn">001</span><span class="mark">UP</span><h3>Upcurrent</h3></figure>
+        <figure class="tile t-rift"><span class="tn">002</span><span class="mark">RF</span><h3>Rift</h3></figure>
+        <figure class="tile t-dor"><span class="tn">003</span><span class="mark">DR</span><h3>Dormer</h3></figure>
+        <figure class="tile t-sky"><span class="tn">004</span><span class="mark">SR</span><h3>Skyline Ready</h3></figure>
+        <figure class="tile t-exp"><span class="tn">005</span><span class="mark">EX</span><h3>Experience</h3></figure>
+        <figure class="tile t-comp"><span class="tn">006</span><span class="mark">∑</span><h3>Competitions</h3></figure>
+        <figure class="tile t-learn"><span class="tn">007</span><span class="mark">∂</span><h3>Learning now</h3></figure>
+        <figure class="tile t-talk"><span class="tn">008</span><span class="mark">✦</span><h3>Let's talk</h3></figure>
+      </div>
+    </div>
+    <div class="hint">Scroll to fly through</div>
+  </div>
+  <div class="spacer" id="spacer"></div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Anmol Srivastava</span><span>Built with AI tools, explained by me.</span></div></footer>
+
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // header shadow
+  var hdr=document.getElementById('top');
+  addEventListener('scroll',function(){hdr.classList.toggle('scrolled',scrollY>20)},{passive:true});
+
+  // rotating word
+  var words=['AI products','websites','Mac apps','data tools'],wi=0,rot=document.getElementById('rot');
+  if(!reduce) setInterval(function(){
+    rot.className='rot grad out';
+    setTimeout(function(){wi=(wi+1)%words.length;rot.textContent=words[wi];rot.className='rot grad in'},330);
+  },2600);
+
+  // copy email
+  var cp=document.getElementById('copy');
+  cp.addEventListener('click',function(){
+    var t=document.getElementById('em').textContent;
+    try{navigator.clipboard.writeText(t).then(function(){cp.textContent='Copied';setTimeout(function(){cp.textContent='Copy'},1500)})}catch(e){}
+  });
+
+  // pixel portrait: the photo is drawn as square pixels; the lower part breaks up and drifts down
+  var pc=document.getElementById('pix'),px=pc.getContext('2d'),img=new Image(),cells=[],t0=performance.now();
+  img.src='anmol-cutout.webp';
+  img.onload=function(){
+    var N=88,c=document.createElement('canvas');c.width=N;c.height=N;var cx=c.getContext('2d');
+    // fit the photo into the disc: square crop, slightly zoomed
+    cx.drawImage(img,0,0,img.width,img.height,N*.08,N*.06,N*.84,N*.94);
+    var d=cx.getImageData(0,0,N,N).data;
+    for(var y=0;y<N;y++)for(var x=0;x<N;x++){var i=(y*N+x)*4;if(d[i+3]>40){
+      var lower=y/N>.72, drift=lower?Math.random():0;
+      cells.push({x:x,y:y,c:'rgb('+d[i]+','+d[i+1]+','+d[i+2]+')',drift:drift,seed:Math.random()*6.28});
+    }}
+    sizePix();requestAnimationFrame(drawPix);
+  };
+  function sizePix(){var r=pc.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2);pc.width=r.width*dpr;pc.height=r.height*dpr;}
+  addEventListener('resize',sizePix);
+  function drawPix(now){
+    var W=pc.width,H=pc.height,N=88,s=W/N,t=(now-t0)/1000;
+    px.clearRect(0,0,W,H);
+    for(var k=0;k<cells.length;k++){var p=cells[k],ox=0,oy=0,a=1,sz=s*.9;
+      if(p.drift>0){var ph=reduce?0:((t*.25+p.drift)%1);oy=ph*s*10*p.drift;ox=Math.sin(p.seed+t)*s*.6*p.drift;a=1-ph*p.drift;sz=s*(.9-.4*ph*p.drift);}
+      px.globalAlpha=Math.max(a,0);px.fillStyle=p.c;px.fillRect(p.x*s+ox,p.y*s+oy,sz,sz);}
+    px.globalAlpha=1;
+    if(!reduce)requestAnimationFrame(drawPix);
+  }
+
+  // fly-through
+  var fly=document.getElementById('fly'),spacer=document.getElementById('spacer'),cards=[].slice.call(document.querySelectorAll('.card')),
+      tiles=[].slice.call(document.querySelectorAll('.tile')),prog=document.getElementById('prog'),n=cards.length,
+      mq=matchMedia('(max-width:900px),(prefers-reduced-motion:reduce)');
+  var PER=window.innerHeight*0.95;
+  function layout(){PER=innerHeight*.95;spacer.style.height=mq.matches?'0px':(PER*n)+'px';
+    // index links jump to the right point of the fly-through
+    cards.forEach(function(c,i){c.id='ch-'+(i+1)});
+  }
+  layout();addEventListener('resize',layout);
+  document.querySelectorAll('a[href^="#ch-"]').forEach(function(a){a.addEventListener('click',function(e){
+    var i=parseInt(a.getAttribute('href').slice(4),10)-1;
+    if(mq.matches){return}
+    e.preventDefault();scrollTo({top:fly.offsetTop+i*PER+PER*.35,behavior:'smooth'});
+  })});
+  var active=-1,vel=0,lastY=scrollY;
+  function update(){
+    if(mq.matches)return;
+    var p=(scrollY-fly.offsetTop)/PER; // 0..n
+    var clamped=Math.max(0,Math.min(n-.001,p));
+    var idx=Math.floor(clamped);
+    if(idx!==active){cards.forEach(function(c,i){c.classList.toggle('on',i===idx)});active=idx;}
+    prog.style.width=(Math.max(0,Math.min(1,p/n))*100)+'%';
+    tiles.forEach(function(t,i){
+      var f=clamped-i; // -1 coming, 0..1 current, >1 gone
+      var z,o,r;
+      if(f< -1){z=-1800;o=0;r=0}
+      else if(f<0){z=-1800*(-f);o=1+f;r=(-f)*8}
+      else if(f<.75){z=0;o=1;r=0}
+      else {var g=(f-.75)/.25;z=g*900;o=1-g;r=-g*6}
+      t.style.transform='translate(-50%,-50%) translateZ('+z+'px) rotateY('+r+'deg)';
+      t.style.opacity=o;t.style.zIndex=100-i;
+    });
+  }
+  addEventListener('scroll',function(){vel+=Math.abs(scrollY-lastY);lastY=scrollY;update()},{passive:true});
+  update();
+
+  // pixel field: small squares streaming outward; faster while scrolling
+  var fc=document.getElementById('field'),fx=fc.getContext('2d'),pts=[],COLS=['#5b4cf0','#9b45e6','#f0702e','#111114','#16a34a','#0ea5e9','#d4d0c4'];
+  function sizeField(){var dpr=Math.min(devicePixelRatio||1,2);fc.width=innerWidth*dpr;fc.height=innerHeight*dpr;fx.setTransform(dpr,0,0,dpr,0,0)}
+  sizeField();addEventListener('resize',sizeField);
+  for(var i=0;i<420;i++)pts.push({x:(Math.random()-.5)*2,y:(Math.random()-.5)*2,z:Math.random(),c:COLS[(Math.random()*COLS.length)|0],w:Math.random()<.12?3:1});
+  function drawField(){
+    var W=innerWidth,H=innerHeight,cx=W*.68,cy=H*.52;
+    var speed=.0016+Math.min(vel,120)*.00018;vel*=.9;
+    fx.clearRect(0,0,W,H);
+    for(var i=0;i<pts.length;i++){var q=pts[i];q.z-=speed;if(q.z<=.02){q.z=1;q.x=(Math.random()-.5)*2;q.y=(Math.random()-.5)*2}
+      var k=.55/q.z,sx=cx+q.x*W*.5*k,sy=cy+q.y*H*.5*k,sz=Math.max(1.5,(1-q.z)*7*q.w);
+      if(sx<-20||sx>W+20||sy<-20||sy>H+20)continue;
+      fx.globalAlpha=Math.min(1,(1-q.z)*1.4)*.75;fx.fillStyle=q.c;fx.fillRect(sx,sy,sz,sz*.8);}
+    fx.globalAlpha=1;
+    if(!mq.matches)requestAnimationFrame(drawField);
+  }
+  if(!mq.matches)requestAnimationFrame(drawField);
+  mq.addEventListener&&mq.addEventListener('change',function(){layout();update();if(!mq.matches)requestAnimationFrame(drawField)});
+})();
+</script>
+</body>
+</html>
