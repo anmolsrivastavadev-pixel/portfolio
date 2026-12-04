@@ -105,7 +105,7 @@ h1 .rot.in{animation:wordIn .45s cubic-bezier(.2,.8,.2,1) both}
 .index{padding:40px 0 20px}
 .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--faint);display:flex;align-items:center;gap:12px}
 .eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
-.index ol{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.index ol{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .index a{display:flex;gap:12px;align-items:baseline;padding:14px 16px;border-radius:14px;text-decoration:none;background:rgba(255,255,255,.6);border:1px solid var(--line);transition:background .15s,transform .15s}
 .index a:hover{background:#fff;transform:translateY(-2px)}
 .index a em{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--violet)}
@@ -149,6 +149,7 @@ h1 .rot.in{animation:wordIn .45s cubic-bezier(.2,.8,.2,1) both}
 .tile .tn{position:relative;align-self:flex-start;font-family:var(--mono);font-size:12px;background:rgba(0,0,0,.25);padding:4px 9px;border-radius:8px}
 .tile .mark{position:absolute;right:20px;top:10px;font-family:var(--display);font-weight:800;font-size:110px;letter-spacing:-.06em;opacity:.18;line-height:1}
 .tile h3{position:relative;margin:0;font-family:var(--display);font-weight:800;font-size:clamp(28px,3vw,40px);letter-spacing:-.04em;line-height:1}
+.t-axis{background:linear-gradient(135deg,#111114,#5b4cf0)}
 .t-up{background:linear-gradient(135deg,#2563eb,#06b6d4)}
 .t-rift{background:linear-gradient(135deg,#e11d48,#f97316)}
 .t-dor{background:linear-gradient(135deg,#1f2937,#6d28d9)}
@@ -185,9 +186,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <a class="brand" href="#home"><span class="logo"><span class="grad">AS</span></span><span><b>Anmol Srivastava</b><small>AI · Builder · Student</small></span></a>
     <nav aria-label="Primary">
       <a href="#journey">Work</a>
-      <a href="#ch-5">Experience</a>
+      <a href="#ch-6">Experience</a>
       <a class="cv" href="/resume.pdf" target="_blank" rel="noopener">CV</a>
-      <a class="cta" href="#ch-8">Get in touch</a>
+      <a class="cta" href="#ch-9">Get in touch</a>
     </nav>
   </div>
 </header>
@@ -201,9 +202,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <p class="lede">I'm <b>Anmol Srivastava</b>, a Year 12 student at Redland Green School studying Maths, Further Maths, Computer Science and Physics. I build with AI coding tools, and I'm learning the engineering underneath so I can explain every part.</p>
       <div class="btns">
         <a class="btn dark" href="#journey">See my work <svg viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <a class="btn" href="#ch-1">Fly through my projects</a>
+        <a class="btn" href="#ch-1">Fly through my work</a>
       </div>
-      <div class="tags"><span>AI products</span><span>Swarm robotics</span><span>Maths &amp; CS</span><span>Bristol, UK</span></div>
+      <div class="tags"><span>AI products</span><span>AI safety research</span><span>Swarm robotics</span><span>Maths &amp; CS</span><span>Bristol, UK</span></div>
       <div class="stats">
         <div class="stat"><b>4</b><span>products built</span></div>
         <div class="stat"><b>3</b><span>platforms: web, Mac, Android</span></div>
@@ -226,14 +227,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap">
     <p class="eyebrow">Index</p>
     <ol>
-      <li><a href="#ch-1"><em>001</em><span>Upcurrent</span></a></li>
-      <li><a href="#ch-2"><em>002</em><span>Rift</span></a></li>
-      <li><a href="#ch-3"><em>003</em><span>Dormer</span></a></li>
-      <li><a href="#ch-4"><em>004</em><span>Skyline Ready</span></a></li>
-      <li><a href="#ch-5"><em>005</em><span>Experience</span></a></li>
-      <li><a href="#ch-6"><em>006</em><span>Competitions</span></a></li>
-      <li><a href="#ch-7"><em>007</em><span>Learning now</span></a></li>
-      <li><a href="#ch-8"><em>008</em><span>Contact</span></a></li>
+      <li><a href="#ch-1"><em>001</em><span>AI safety research</span></a></li>
+      <li><a href="#ch-2"><em>002</em><span>Upcurrent</span></a></li>
+      <li><a href="#ch-3"><em>003</em><span>Rift</span></a></li>
+      <li><a href="#ch-4"><em>004</em><span>Dormer</span></a></li>
+      <li><a href="#ch-5"><em>005</em><span>Skyline Ready</span></a></li>
+      <li><a href="#ch-6"><em>006</em><span>Experience</span></a></li>
+      <li><a href="#ch-7"><em>007</em><span>Competitions</span></a></li>
+      <li><a href="#ch-8"><em>008</em><span>Learning now</span></a></li>
+      <li><a href="#ch-9"><em>009</em><span>Contact</span></a></li>
     </ol>
   </div>
 </section>
@@ -245,7 +247,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="scene">
       <div class="info">
         <article class="card">
-          <div class="top"><span class="num grad">001</span><span class="chip">AI · Data pipelines</span><span class="status live">Live</span></div>
+          <div class="top"><span class="num grad">001</span><span class="chip">AI safety · Research</span><span class="status">Manuscript</span></div>
+          <h2>Mindral Axis</h2>
+          <p class="pitch">Co-author, with Federico Alessandro and Angelo Erik Scontrino, of a paper on what makes a language model decide to call a tool, and how to steer that from inside the model. Not yet peer reviewed.</p>
+          <ul><li>Showed the experiments give the same results on a Mac (Apple M5) as on the team's GPU workstation</li><li>Got IBM's Granite model running on the Mac, and found and fixed a config mismatch</li><li>Wrote the protocols and supporting code for three of the paper's tests</li></ul>
+          <div class="stack"><span>Qwen3-4B</span><span>Granite</span><span>Apple Silicon</span><span>Steering vectors</span></div>
+        </article>
+        <article class="card">
+          <div class="top"><span class="num grad">002</span><span class="chip">AI · Data pipelines</span><span class="status live">Live</span></div>
           <h2>Upcurrent</h2>
           <p class="pitch">A free dashboard that spots which AI tools are actually taking off.</p>
           <img src="/shot-upcurrent.jpg" alt="Upcurrent dashboard" loading="lazy">
@@ -254,7 +263,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <a class="visit" href="https://anmolsrivastavadev-pixel.github.io/upcurrent/" target="_blank" rel="noopener">Visit Upcurrent <svg viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
         </article>
         <article class="card">
-          <div class="top"><span class="num grad">002</span><span class="chip">AI · Market research</span><span class="status live">Live</span></div>
+          <div class="top"><span class="num grad">003</span><span class="chip">AI · Market research</span><span class="status live">Live</span></div>
           <h2>Rift</h2>
           <p class="pitch">Market research that starts from real customer pain.</p>
           <img src="/shot-rift.jpg" alt="Rift" loading="lazy">
@@ -263,7 +272,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <a class="visit" href="https://rift-fawn.vercel.app/" target="_blank" rel="noopener">Visit Rift <svg viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
         </article>
         <article class="card">
-          <div class="top"><span class="num grad">003</span><span class="chip">macOS · AI assistant</span><span class="status live">Live</span></div>
+          <div class="top"><span class="num grad">004</span><span class="chip">macOS · AI assistant</span><span class="status live">Live</span></div>
           <h2>Dormer</h2>
           <p class="pitch">An AI companion that lives on your Mac.</p>
           <img src="/shot-dormer.jpg" alt="Dormer" loading="lazy">
@@ -272,7 +281,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <a class="visit" href="https://website-delta-six-64.vercel.app/" target="_blank" rel="noopener">Visit Dormer <svg viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
         </article>
         <article class="card">
-          <div class="top"><span class="num grad">004</span><span class="chip">Android · Prototype</span><span class="status">Paused</span></div>
+          <div class="top"><span class="num grad">005</span><span class="chip">Android · Prototype</span><span class="status">Paused</span></div>
           <h2>Skyline Ready</h2>
           <p class="pitch">Storage planning for phone-first creators and crews.</p>
           <img src="/shot-skyline.jpg" alt="Skyline Ready" loading="lazy">
@@ -281,7 +290,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <a class="visit" href="https://skyline-ready.vercel.app/" target="_blank" rel="noopener">See the prototype <svg viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
         </article>
         <article class="card">
-          <div class="top"><span class="num grad">005</span><span class="chip">Experience</span></div>
+          <div class="top"><span class="num grad">006</span><span class="chip">Experience</span></div>
           <h2>Experience</h2>
           <div class="rows">
             <div class="row"><b>Bristol Robotics Lab <em>Jul 2027</em></b><p>Confirmed placement in Prof Sabine Hauert's swarm robotics group: running Kilobot experiments on how robots reach group decisions, and coding their behaviour in C.</p></div>
@@ -290,7 +299,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           </div>
         </article>
         <article class="card">
-          <div class="top"><span class="num grad">006</span><span class="chip">Competitions</span></div>
+          <div class="top"><span class="num grad">007</span><span class="chip">Competitions</span></div>
           <h2>Competitions</h2>
           <div class="rows">
             <div class="row"><b>MEI Ritangle <em>Oct – Dec 2026</em></b><p>Team maths competition. We cracked a lattice problem by switching from guessing to a systematic search in Python.</p></div>
@@ -300,7 +309,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           </div>
         </article>
         <article class="card">
-          <div class="top"><span class="num grad">007</span><span class="chip">Learning now</span></div>
+          <div class="top"><span class="num grad">008</span><span class="chip">Learning now</span></div>
           <h2>Learning now</h2>
           <p class="pitch">I build with AI tools, and I'm learning what's underneath, so I can explain every line.</p>
           <div class="rows">
@@ -310,7 +319,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           </div>
         </article>
         <article class="card">
-          <div class="top"><span class="num grad">008</span><span class="chip">Contact</span></div>
+          <div class="top"><span class="num grad">009</span><span class="chip">Contact</span></div>
           <h2 class="big">Let's build<br><span class="grad">something people use.</span></h2>
           <p class="pitch">Got an internship, a project or an idea? Email is the fastest way to reach me.</p>
           <a class="btn dark" href="mailto:anmol.srivastava.dev@gmail.com" style="align-self:flex-start">Send an email <svg viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></a>
@@ -320,14 +329,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         </article>
       </div>
       <div class="tiles" aria-hidden="true">
-        <figure class="tile t-up"><span class="tn">001</span><span class="mark">UP</span><h3>Upcurrent</h3></figure>
-        <figure class="tile t-rift"><span class="tn">002</span><span class="mark">RF</span><h3>Rift</h3></figure>
-        <figure class="tile t-dor"><span class="tn">003</span><span class="mark">DR</span><h3>Dormer</h3></figure>
-        <figure class="tile t-sky"><span class="tn">004</span><span class="mark">SR</span><h3>Skyline Ready</h3></figure>
-        <figure class="tile t-exp"><span class="tn">005</span><span class="mark">EX</span><h3>Experience</h3></figure>
-        <figure class="tile t-comp"><span class="tn">006</span><span class="mark">∑</span><h3>Competitions</h3></figure>
-        <figure class="tile t-learn"><span class="tn">007</span><span class="mark">∂</span><h3>Learning now</h3></figure>
-        <figure class="tile t-talk"><span class="tn">008</span><span class="mark">✦</span><h3>Let's talk</h3></figure>
+        <figure class="tile t-axis"><span class="tn">001</span><span class="mark">AX</span><h3>Mindral Axis</h3></figure>
+        <figure class="tile t-up"><span class="tn">002</span><span class="mark">UP</span><h3>Upcurrent</h3></figure>
+        <figure class="tile t-rift"><span class="tn">003</span><span class="mark">RF</span><h3>Rift</h3></figure>
+        <figure class="tile t-dor"><span class="tn">004</span><span class="mark">DR</span><h3>Dormer</h3></figure>
+        <figure class="tile t-sky"><span class="tn">005</span><span class="mark">SR</span><h3>Skyline Ready</h3></figure>
+        <figure class="tile t-exp"><span class="tn">006</span><span class="mark">EX</span><h3>Experience</h3></figure>
+        <figure class="tile t-comp"><span class="tn">007</span><span class="mark">∑</span><h3>Competitions</h3></figure>
+        <figure class="tile t-learn"><span class="tn">008</span><span class="mark">∂</span><h3>Learning now</h3></figure>
+        <figure class="tile t-talk"><span class="tn">009</span><span class="mark">✦</span><h3>Let's talk</h3></figure>
       </div>
     </div>
     <div class="hint">Scroll to fly through</div>
